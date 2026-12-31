@@ -1,0 +1,21 @@
+[project]
+name = "islamabad-airport-flights"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "bs4>=0.0.2",
+    "datetime>=6.0",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.5",
+    "requests>=2.34.2",
+    "supabase>=2.34.3",
+]
+
+[project.scripts]
+islamabad-airport-flights = "islamabad_airport_flights:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
